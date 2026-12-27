@@ -1,0 +1,7 @@
+#!/usr/bin/env -S python3 -B
+"""Entry point for qq-cleaner."""
+
+from qq_cleaner.cli import run
+
+if __name__ == "__main__":
+    run()
